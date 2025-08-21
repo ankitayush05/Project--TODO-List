@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TO-DOs list</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+  <div class="main">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">TO-DOs List</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Sleep
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">So jao</a></li>
+            <li><a class="dropdown-item" href="#">Uth Jao</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Gaana sun lo</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-disabled="true">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" id="searchInput"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+    <div  class="container my-4">
+        <h2 class="text-center">TODOs List</h2>
+
+    <div class="mb-3">
+        <label for="title" class="form-label"><b>Title</b></label>
+        <input type="text" class="form-control" id="title" aria-describedby="emailHelp">
+        <div id="emailHelp" class="form-text">Add an item to the list.</div>
+    </div>
+    <div class="mb-3">
+        <label for="description"><b>Description</b></label>
+        <textarea class="form-control" id="description" rows="3"></textarea>
+    </div>
+    <button id="add" class="btn btn-primary">Add to List</button>
+    <button id="clear" class="btn btn-primary" onclick="clearStorage()">Clear list</button>
+
+
+    <div id="items" class="my-4">
+        <h2>Your Items</h2>
+        <table class="table">
+        <thead>
+            <tr>
+            <th scope="col">SNo</th>
+            <th scope="col">Item Title</th>
+            <th scope="col">Item Description</th>
+            <th scope="col">Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody">
+            <!-- <tr>
+            <th scope="row">1</th>
+            <td>Complete Javascript</td>
+            <td>Complete it before 15th July.</td>
+            <td><button class="btn btn-sm btn-primary">Delete</button></td>
+            </tr> -->
+        </tbody>
+        </table>
+    </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
